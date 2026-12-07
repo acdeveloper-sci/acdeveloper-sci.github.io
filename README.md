@@ -27,9 +27,16 @@ acdeveloper-sci.github.io/
     ├── js/
     │   ├── theme-init.js    — runs in <head>: applies saved theme and language before first paint
     │   └── main.js          — i18n system, theme toggle, mobile menu, typewriter, scroll reveal
+    ├── fonts/
+    │   ├── space-grotesk-latin-{400,500,700}-normal.woff2   — self-hosted font (no Google Fonts request)
+    │   └── OFL-LICENSE.txt      — SIL Open Font License 1.1 (Space Grotesk)
     └── img/
-        ├── logo-acscicomp.svg   — original logo (Adolfo J. Cardozo S.)
-        └── logo-acscicomp.png   — raster fallback
+        ├── logo-acscicomp-96.png — logo shown in the navbar (96 px, ~8 KB; 3× its 32 px size)
+        ├── logo-acscicomp.svg   — source logo (vectorised bitmap, ~205 KB; not referenced by the page)
+        ├── logo-acscicomp.png   — source raster (not referenced by the page)
+        ├── logo-og.png          — 600×600 image for social previews (Open Graph / Twitter)
+        ├── favicon-48.png, favicon-192.png — PNG favicons (transparent)
+        └── apple-touch-icon.png — 180×180 icon for iOS
 ```
 
 ## License

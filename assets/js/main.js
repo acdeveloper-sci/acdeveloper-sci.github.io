@@ -105,7 +105,7 @@ if (window.LANG_SWITCH_ENABLED) {
   if (langBtn) {
     langBtn.disabled = false;
     langBtn.title = '';
-    langBtn.setAttribute('aria-label', 'Change language / Cambiar idioma');
+    langBtn.setAttribute('aria-label', 'EN / ES — Change language / Cambiar idioma');
     langBtn.addEventListener('click', () => {
       const next = root.getAttribute('lang') === 'es' ? 'en' : 'es';
       try { localStorage.setItem('acscicomp-lang', next); } catch (e) {}
@@ -116,6 +116,7 @@ if (window.LANG_SWITCH_ENABLED) {
   try { savedLang = localStorage.getItem('acscicomp-lang'); } catch (e) {}
   applyLang(savedLang || root.getAttribute('lang') || 'en');
 }
+root.classList.remove('i18n-pending');   // set by theme-init.js while texts are swapped
 
 /* ── Theme toggle ─────────────────────────────────────────────── */
 const themeBtn = document.getElementById('theme-toggle');

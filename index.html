@@ -10,37 +10,38 @@
   <link rel="canonical" href="https://acscicomp.com/">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="assets/img/logo-acscicomp.svg">
-  <link rel="icon" type="image/png" href="assets/img/logo-acscicomp.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://acscicomp.com/">
   <meta property="og:title" content="Adolfo J. Cardozo S. — Scientific Computing & AI | AC Scientific Computing">
   <meta property="og:description" content="Freelance scientific computing engineer with nearly five decades of experience. Numerical modeling, computer vision, GIS, hydrology, and AI.">
-  <meta property="og:image" content="https://acscicomp.com/assets/img/logo-acscicomp.png">
+  <meta property="og:image" content="https://acscicomp.com/assets/img/logo-og.png">
   <meta property="og:locale" content="en_US">
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Adolfo J. Cardozo S. — Scientific Computing & AI | AC Scientific Computing">
   <meta name="twitter:description" content="Freelance scientific computing engineer. Numerical modeling, CV, GIS, AI. Nearly five decades of experience.">
-  <meta name="twitter:image" content="https://acscicomp.com/assets/img/logo-acscicomp.png">
+  <meta name="twitter:image" content="https://acscicomp.com/assets/img/logo-og.png">
 
-  <!-- Google Fonts preconnect -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Self-hosted font: preload the two weights used above the fold -->
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 
   <script src="assets/js/theme-init.js"></script>
   <link rel="stylesheet" href="assets/css/main.css">
 </head>
 <body>
-  <a href="#services" class="skip-link" data-i18n="skip">Skip to main content</a>
+  <a href="#main" class="skip-link" data-i18n="skip">Skip to main content</a>
 
   <!-- ── Navbar ──────────────────────────────────────────────── -->
   <nav>
-    <a href="#hero" class="nav-logo" aria-label="AC Developer — acscicomp.com">
-      <span class="nav-logo-icon"><img src="assets/img/logo-acscicomp.svg" alt="AC Developer logo" class="nav-logo-icon" width="32" height="32" loading="lazy"></span>
+    <a href="#hero" class="nav-logo" aria-label="ac.scicomp — acscicomp.com">
+      <span class="nav-logo-icon"><img src="assets/img/logo-acscicomp-96.png" alt="" class="nav-logo-icon" width="32" height="32"></span>
       <span class="nav-logo-text">ac<span>.</span>scicomp</span>
     </a>
     <ul class="nav-links">
@@ -57,6 +58,8 @@
     </div>
     <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
   </nav>
+
+  <main id="main" tabindex="-1">
 
   <!-- ── Hero ────────────────────────────────────────────────── -->
   <section id="hero">
@@ -313,6 +316,8 @@
       </a>
     </div>
   </section>
+
+  </main>
 
   <!-- ── Footer ───────────────────────────────────────────────── -->
   <footer>
